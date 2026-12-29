@@ -2,10 +2,10 @@
   "source": "gold-api.com XAU/USD + Frankfurter USD/IDR",
   "sourceType": "spot",
   "currency": "IDR",
-  "pricePerGram": "2130847.54",
-  "usdPerOunce": "3596.330078",
-  "usdToIdr": "18429",
-  "marketDate": "2026-12-24",
-  "updatedAt": "2026-12-28T08:03:17.000Z",
-  "fetchedAt": "2026-12-28T08:03:21.260Z"
+  "pricePerGram": "2147409.68",
+  "usdPerOunce": "3620.550049",
+  "usdToIdr": "18448",
+  "marketDate": "2026-12-28",
+  "updatedAt": "2026-12-29T08:17:53.000Z",
+  "fetchedAt": "2026-12-29T08:17:55.515Z"
 }
